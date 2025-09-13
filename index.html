@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Wellness Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Student Wellness & Mental Health Monitoring</h1>
+    </header>
+    <main>
+        <section id="checkin">
+            <h2>Daily Mood Check-In</h2>
+            <form id="moodForm">
+                <label for="mood">How are you feeling today?</label>
+                <select id="mood" required>
+                    <option value="">Select Mood</option>
+                    <option value="happy">Happy</option>
+                    <option value="sad">Sad</option>
+                    <option value="anxious">Anxious</option>
+                    <option value="stressed">Stressed</option>
+                    <option value="neutral">Neutral</option>
+                    <option value="excited">Excited</option>
+                </select>
+                <label for="notes">Any notes or thoughts?</label>
+                <textarea id="notes" rows="4"></textarea>
+                <button type="submit">Submit Check-In</button>
+            </form>
+        </section>
+        <section id="dashboard">
+            <h2>Wellness Dashboard</h2>
+            <div id="recommendations">
+                <h3>Personalized Recommendations</h3>
+                <ul id="recList"></ul>
+            </div>
+            <div id="chartContainer">
+                <canvas id="moodChart"></canvas>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
